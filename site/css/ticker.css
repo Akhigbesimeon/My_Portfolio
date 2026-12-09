@@ -1,0 +1,8 @@
+.ticker{border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);overflow:hidden;background:var(--ink);color:var(--paper)}
+.ticker div{display:flex;gap:40px;white-space:nowrap;padding:12px 0;width:max-content;animation:slide 38s linear infinite}
+.ticker span{font-family:var(--display);font-weight:800;font-size:22px;text-transform:uppercase;letter-spacing:-.01em}
+.ticker span:nth-child(3n+1)::after,.ticker span:nth-child(3n+2)::after,.ticker span:nth-child(3n)::after{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;margin-left:40px;vertical-align:middle}
+.ticker span:nth-child(3n+1)::after{background:var(--c)}
+.ticker span:nth-child(3n+2)::after{background:var(--m)}
+.ticker span:nth-child(3n)::after{background:var(--y)}
+@keyframes slide{to{transform:translateX(-50%)}}

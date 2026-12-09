@@ -1,0 +1,6 @@
+header.top{border-bottom:2px solid var(--rule)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+header.top nav{display:flex;gap:22px}
+header.top a{text-decoration:none}
+header.top a:hover{text-decoration:underline;text-underline-offset:4px}
+.status{display:flex;align-items:center;gap:8px}

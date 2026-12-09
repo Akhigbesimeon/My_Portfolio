@@ -1,0 +1,11 @@
+#experience{background:var(--ink);color:var(--paper)}
+#experience .sec-head{border-color:var(--paper)}
+.tl{list-style:none;margin:0;padding:0;display:grid}
+.tl li{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid #444}
+.tl li:first-child{padding-top:0}
+.tl .when{color:var(--y)}
+.tl h3{font-size:26px;font-weight:800;letter-spacing:-.02em}
+.tl p{margin:4px 0 0;color:#cfcfd6;max-width:60ch}
+.edu{margin-top:36px;display:grid;grid-template-columns:200px 1fr;gap:24px}
+.edu .when{color:var(--c)}
+@media(max-width:700px){.tl li,.edu{grid-template-columns:1fr;gap:6px}}

@@ -1,0 +1,11 @@
+/* Plan: print proof sheet. Paper + black ink; cyan/magenta/yellow used boldly only in the hero name and card art. Layout: wide editorial grid with crop-mark corners. */
+:root{--paper:#F3F2EC;--ink:#111114;--mute:#5d5d66;--rule:#111114;--c:#00AEEF;--m:#EC008C;--y:#FFE600;--display:'Bricolage Grotesque','Arial Black',sans-serif;--body:'Instrument Sans',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--m);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
