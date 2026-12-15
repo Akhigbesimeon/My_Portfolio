@@ -1,5 +1,5 @@
 (function(){
- var skills=['Brand identity','Creative direction','Figma','Social content','Photography','Video','Canva','Campaigns','Newsletters','Print and promo','Apparel graphics'];
+ var skills=['Brand identity','Creative direction','Social media','Social carousels','Advocacy design','Data storytelling','Health education','Editorial series','Apparel graphics','Jersey and T-shirt design','Communications','Newsletters','Photography','Video','TypeScript','React','React Native','Node.js','Solidity','Python','Shell scripting','Linux','PostgreSQL','Firebase','Appwrite','Git and GitHub'];
  var t=document.getElementById('tick'),h='';
  for(var r=0;r<2;r++)skills.forEach(function(s){h+='<span>'+s+'</span>'});
  t.innerHTML=h;
