@@ -14,33 +14,84 @@
 <link rel="stylesheet" href="css/hero.css">
 <link rel="stylesheet" href="css/ticker.css">
 <link rel="stylesheet" href="css/work.css">
+<link rel="stylesheet" href="css/tech.css">
 <link rel="stylesheet" href="css/experience.css">
 <link rel="stylesheet" href="css/contact.css">
 </head>
 <body>
 <header class="top">
  <div class="wrap">
-  <span class="mono status">Kigali, Rwanda / Open to design work</span>
-  <nav class="mono" aria-label="Sections"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+  <span class="mono status">Kigali, Rwanda / Open to design and dev work</span>
+  <nav class="mono" aria-label="Sections"><a href="#tech">Tech</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
  </div>
 </header>
 
 <section class="hero" id="top">
  <span class="crop a"></span><span class="crop b"></span>
  <div class="wrap">
-  <div class="hero-grid" style="margin-bottom:6px">
-   <div class="meta mono" style="grid-column:1/-1;display:flex;justify-content:space-between"><span>Portfolio / 2026</span><span>Graphic design</span></div>
-  </div>
   <div class="stack" id="stack">
    <h1>Simeon<br>Akhigbe</h1>
   </div>
   <div class="hero-grid">
-   <p class="lead">I design brands, campaigns and visual stories for African communities. Graphic design team lead at Swift Haven Africa and former communications intern at Iwacu in Africa.</p>
+   <p class="lead">I design brands, campaigns and visual stories for African communities. Graphic design team lead at Swift Haven Africa and former communications intern at Iwacu in Africa. I also build software: blockchain credentialing, web and mobile apps.</p>
   </div>
  </div>
 </section>
 
 <div class="ticker" aria-label="Skills"><div id="tick"></div></div>
+
+<section class="block" id="tech">
+ <div class="wrap">
+  <div class="sec-head"><h2>Tech background</h2><span class="mono">4 projects / software engineering</span></div>
+  <div class="tech-intro">
+   <p>I design and I build. Alongside graphic design I train as a software engineer at ALU, and I make blockchain, web and mobile products, from credentialing for self-taught developers to events and couples apps. Design taught me how things should look and read. Code is teaching me how they work underneath.</p>
+   <div class="stackrow mono" aria-label="Tech skills"><span>TypeScript</span><span>React</span><span>React Native</span><span>Node.js</span><span>Solidity</span><span>Python</span><span>Shell / Bash</span><span>Linux</span><span>PostgreSQL</span><span>Firebase</span><span>Appwrite</span><span>Git and GitHub</span></div>
+  </div>
+  <div class="tprojects">
+   <article class="tproj">
+    <span class="no" aria-hidden="true">01</span>
+    <span class="mono kind">Blockchain / Web / Mobile</span>
+    <h3>VeriSkill</h3>
+    <p>A credentialing protocol for self-taught developers in Sub-Saharan Africa, piloting in Kigali. A skill claim climbs six trust layers, from evidence links and an automated GitHub scan to peer and expert review, before it is minted as a non-transferable ERC-721 credential on Ethereum Sepolia. Recruiters verify by QR code in a mobile app or through a public API.</p>
+    <p class="stat mono">132 tests / 27.2% less gas per mint than a naive ERC-721</p>
+    <div class="chips mono"><span>TypeScript</span><span>React</span><span>Expo</span><span>Node.js</span><span>PostgreSQL</span><span>Solidity</span></div>
+    <div class="links mono"><a href="https://github.com/Akhigbesimeon/VeriSkill" target="_blank" rel="noopener">GitHub</a><a href="https://sepolia.etherscan.io/address/0x14032516c8e06CC0530b1BA8F9345B10315b5C4A" target="_blank" rel="noopener">Contract</a><a href="https://docs.google.com/document/d/1gQpLK8-hBcd5Wqkd7nOjYxKkEOTuM0TxYw7MYddSKhQ/edit?usp=sharing" target="_blank" rel="noopener">Technical report</a><a href="https://drive.google.com/drive/folders/1UFPtMPk62hOIdYH7tRyplDnmSy5D4yUr?usp=sharing" target="_blank" rel="noopener">Demo video</a></div>
+   </article>
+   <article class="tproj">
+    <span class="no" aria-hidden="true">02</span>
+    <span class="mono kind">Blockchain / Web</span>
+    <h3>LearnCred</h3>
+    <p>A decentralised credentialing platform. Authorised educators mint skill credentials straight to a student's wallet through an Issuer Console, and any employer can verify them for free in a public Verification Workspace by wallet address. Issuance is restricted, verification is open.</p>
+    
+    <div class="chips mono"><span>Solidity</span><span>Ethereum Sepolia</span><span>React Native Web</span><span>ethers.js</span><span>TypeScript</span></div>
+    <div class="links mono"><a href="https://github.com/Akhigbesimeon/LearnCred" target="_blank" rel="noopener">GitHub</a></div>
+   </article>
+   <article class="tproj">
+    <span class="no" aria-hidden="true">03</span>
+    <span class="mono kind">Mobile app</span>
+    <h3>Yoloho</h3>
+    <p>An events app: discover and create events, get QR-code tickets, scan them at the door, chat with other attendees and follow organisers. Organisers get a dashboard with analytics. Email OTP sign-up runs on an Appwrite cloud function, and the interface comes in English, French, Arabic, Kinyarwanda and Swahili.</p>
+    
+    <div class="chips mono"><span>React Native</span><span>Expo</span><span>TypeScript</span><span>Appwrite</span><span>i18n</span></div>
+    <div class="links mono"><a href="https://github.com/Akhigbesimeon/Yoloho" target="_blank" rel="noopener">GitHub</a></div>
+   </article>
+   <article class="tproj">
+    <span class="no" aria-hidden="true">04</span>
+    <span class="mono kind">Mobile app</span>
+    <h3>Amour</h3>
+    <p>A shared app for couples with more than twenty features: journal, countdowns, date ideas, love languages, mood history, gratitude, bucket list, photos, games and a mailbox for love notes. Data is stored in Firebase Realtime Database.</p>
+    
+    <div class="chips mono"><span>React Native</span><span>Expo</span><span>TypeScript</span><span>Firebase</span></div>
+    <div class="links mono"><a href="https://github.com/Akhigbesimeon/Amour_app" target="_blank" rel="noopener">GitHub</a></div>
+   </article>
+  </div>
+  <div class="coursework">
+   <span class="mono">ALU coursework</span>
+   <div class="cwl mono"><a href="https://github.com/Akhigbesimeon/alu-zero_day" target="_blank" rel="noopener">alu-zero_day</a><a href="https://github.com/Akhigbesimeon/alu-shell" target="_blank" rel="noopener">alu-shell</a><a href="https://github.com/Akhigbesimeon/alu-higher_level_programming" target="_blank" rel="noopener">alu-higher_level_programming</a><a href="https://github.com/Akhigbesimeon/alu-scripting" target="_blank" rel="noopener">alu-scripting</a><a href="https://github.com/Akhigbesimeon/alu-web-development" target="_blank" rel="noopener">alu-web-development</a><a href="https://github.com/Akhigbesimeon/Linux_commands" target="_blank" rel="noopener">Linux_commands</a></div>
+  </div>
+  <div class="tech-more"><a class="btn" href="https://github.com/Akhigbesimeon" target="_blank" rel="noopener">See all repositories</a><span class="mono" style="color:var(--mute)">github.com/Akhigbesimeon</span></div>
+ </div>
+</section>
 
 <section class="block" id="work">
  <div class="wrap">
@@ -288,8 +339,9 @@
 
 <section class="block" id="experience">
  <div class="wrap">
-  <div class="sec-head"><h2>Design experience</h2><span class="mono">Newest first</span></div>
+  <div class="sec-head"><h2>Experience</h2><span class="mono">Newest first</span></div>
   <ol class="tl">
+   <li><span class="mono when">Software engineering</span><div><h3>Software Engineering Student, ALU</h3><p>Built VeriSkill and LearnCred (blockchain credentialing) and the Yoloho and Amour mobile apps, alongside coursework in Linux, shell scripting and Python.</p></div></li>
    <li><span class="mono when">Jul to Oct 2026</span><div><h3>Communications Intern, Iwacu in Africa</h3><p>Content, newsletters, reports, photo and video, digital platforms and campaigns for a Kigali-based organisation.</p></div></li>
    <li><span class="mono when">Jul 2025 / now</span><div><h3>Graphics Design Team Lead, Swift Haven Africa</h3><p>Lead design strategy, visual identity and creative direction for a health-access social enterprise.</p></div></li>
    <li><span class="mono when">Apparel design</span><div><h3>Graphic Designer, Eclipse Rave (ER)</h3><p>T-shirt graphics for a streetwear label: gothic back prints and a slogan graphic, tested across several shirt colours.</p></div></li>
@@ -305,7 +357,7 @@
    <span class="mono">Email</span>
    <a class="addr" href="mailto:akhigbesimeon2@gmail.com">akhigbesimeon2@gmail.com</a>
    <button id="copy" type="button">Copy address</button>
-   <span class="mono" style="color:var(--mute);text-transform:none;letter-spacing:0">Based in Kigali. Brand, campaign and social design.</span>
+   <span class="mono" style="color:var(--mute);text-transform:none;letter-spacing:0">Based in Kigali. Brand, campaign and social design, and web and software projects.</span>
   </div>
  </div>
 </section>
